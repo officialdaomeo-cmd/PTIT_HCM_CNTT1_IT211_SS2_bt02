@@ -1,0 +1,7 @@
+POST thường dùng để tạo mới tài nguyên.
+PUT thường dùng để cập nhật hoặc thay thế tài nguyên tại một URL cụ thể.
+lỗi nếu bị trùng Nếu client gửi id
+                 Nhưng server không tìm thấy id đó
+                 Server lại tạo bản ghi mới
+
+                 Đây là lỗi logic.
